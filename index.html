@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -483,117 +484,6 @@
       font-size: 1.12rem;
       line-height: 1.5;
     }
-        .project-art:before {
-      content: "";
-      position: absolute;
-      width: 220px;
-      height: 220px;
-      border: 1px solid rgba(16,27,60,.14);
-      border-radius: 50%;
-    }
-
-    .project-art:after {
-      content: "";
-      position: absolute;
-      width: 160px;
-      height: 160px;
-      border: 1px solid rgba(16,27,60,.14);
-      border-radius: 50%;
-    }
-
-    .project-logo {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-      font-weight: 950;
-      letter-spacing: -.07em;
-      font-size: 2rem;
-    }
-
-    .blossom { background: #f5dfe6; color: #703c56; }
-    .safety { background: #dce8f4; color: #163d60; }
-    .poppi { background: #f8e5bb; color: #a64d28; }
-
-    .project-body { padding: 23px 24px 25px; }
-
-    .project-type {
-      font-size: .7rem;
-      color: var(--blue);
-      text-transform: uppercase;
-      letter-spacing: .13em;
-      font-weight: 850;
-    }
-
-    .project h3 {
-      color: var(--navy);
-      margin: 9px 0 8px;
-      font-size: 1.25rem;
-    }
-
-    .project p {
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.6;
-      font-size: .92rem;
-    }
-
-    .work-note {
-      color: #66708a;
-      font-size: .82rem;
-      margin-top: 22px;
-    }
-
-    /* Featured case study */
-    .case-study {
-      background: white;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      margin: 0 0 28px;
-      box-shadow: 0 12px 36px rgba(16,27,60,.06);
-    }
-
-    .case-study-top {
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      gap: 28px;
-      padding: 32px;
-      align-items: center;
-      background: #f9edf1;
-    }
-
-    .case-study-label {
-      color: #9a5570;
-      text-transform: uppercase;
-      letter-spacing: .14em;
-      font-size: .7rem;
-      font-weight: 850;
-    }
-
-    .case-study-top h3 {
-      color: #703c56;
-      font-size: clamp(1.8rem, 4vw, 2.6rem);
-      letter-spacing: -.055em;
-      line-height: 1;
-      margin: 12px 0;
-    }
-
-    .case-study-top p {
-      color: #765d69;
-      line-height: 1.7;
-      margin: 0;
-    }
-
-    .case-study-message {
-      background: white;
-      border: 1px solid rgba(112,60,86,.14);
-      border-radius: 18px;
-      padding: 25px;
-      color: #703c56;
-      font-weight: 800;
-      font-size: 1.12rem;
-      line-height: 1.5;
-    }
 
     .case-study-details {
       display: grid;
@@ -809,7 +699,446 @@
     }
 
     .team-intro { max-width: 760px; }
-                <button class="project-button" type="button" id="sibcProject" aria-haspopup="dialog" aria-controls="sibcModal">
+
+    /* Contact section */
+
+    .contact {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 { color: white; }
+
+    .contact .section-intro {
+      color: #c5cee4;
+      margin: 22px auto;
+    }
+
+    .contact-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 15px;
+      padding: 17px 27px;
+      border-radius: 999px;
+      background: var(--blue);
+      color: white;
+      font-weight: 800;
+      font-size: 1rem;
+      transition: transform .2s, background .2s;
+    }
+
+    .contact-email:hover {
+      transform: translateY(-3px);
+      background: #405bd4;
+    }
+
+    .contact-address {
+      color: #c5cee4;
+      margin-top: 22px;
+      font-size: .95rem;
+    }
+
+    footer {
+      background: #0b142e;
+      color: #b8c1d8;
+      padding: 25px 0;
+      font-size: .82rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      color: white;
+      font-weight: 900;
+      letter-spacing: -.05em;
+    }
+
+    .footer-email {
+      color: white;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-email:hover { color: #aebdff; }
+
+    /* Project galleries */
+
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(8,15,34,.82);
+      padding: 28px;
+      overflow: auto;
+    }
+
+    .modal-backdrop.open { display: block; }
+
+    .project-modal {
+      max-width: 1050px;
+      margin: 30px auto;
+      background: var(--cream);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 30px 100px rgba(0,0,0,.35);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 24px 28px;
+    }
+
+    .modal-head h2 {
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    .modal-close {
+      width: 42px;
+      height: 42px;
+      border: 0;
+      border-radius: 50%;
+      background: #e8ebf4;
+      color: var(--navy);
+      font-size: 1.5rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover { background: #dce3fa; }
+
+    .modal-copy {
+      color: var(--muted);
+      padding: 0 28px 18px;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .modal-copy a {
+      color: var(--blue);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .ad-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      padding: 0 28px 30px;
+      align-items: start;
+    }
+
+    .ad-gallery figure {
+      margin: 0;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .ad-gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      cursor: zoom-in;
+    }
+
+    .ad-gallery figcaption {
+      padding: 12px 14px;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+
+    body.modal-open { overflow: hidden; }
+
+    /* Responsive design */
+
+    @media (max-width: 850px) {
+      .hero-grid, .about-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .hero { padding: 75px 0; }
+      .hero-art { min-height: 300px; }
+
+      .services, .work-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .section-head { display: block; }
+      .section-intro { margin-top: 18px; }
+      .team { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 32px, 1160px); }
+      nav { height: 68px; }
+      .menu-btn { display: block; }
+
+      .navlinks {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        padding: 20px 22px 24px;
+        background: var(--cream);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+      }
+
+      .navlinks.open { display: flex; }
+      .nav-cta { text-align: center; }
+
+      .hero { padding: 66px 0 58px; }
+      .hero-grid { gap: 15px; }
+      .hero-art { min-height: 260px; }
+
+      .mae-stamp {
+        width: 140px;
+        height: 140px;
+        font-size: 3.2rem;
+        border-radius: 34px;
+      }
+
+      .orbit { width: 260px; }
+      .float-tag { font-size: .72rem; }
+      section { padding: 70px 0; }
+
+      .services, .work-grid, .team {
+        grid-template-columns: 1fr;
+      }
+
+      .service { min-height: auto; }
+
+      .ad-gallery {
+        grid-template-columns: 1fr;
+        padding: 0 16px 20px;
+      }
+
+      .modal-head { padding: 18px 16px; }
+      .modal-copy { padding: 0 16px 16px; }
+      .modal-backdrop { padding: 10px; }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+
+  <header class="topbar">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="MAE Media home">
+          <span class="brand-mark">M.</span> MAE MEDIA
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navlinks">
+          Menu
+        </button>
+
+        <div class="navlinks" id="navlinks">
+          <a href="#about">About</a>
+          <a href="#services">What we do</a>
+          <a href="#work">Case studies</a>
+          <a href="#team">The team</a>
+          <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Psychology-led insights. Data-informed strategy. Creatives that connects.</div>
+          <h1>Make your<br><span>mark.</span></h1>
+
+          <p class="hero-copy">
+            We’re MAE Media, a student-led creative team that uses our combined background in psychology, consumer behavior, and analytics to understand what moves people. We turn those insights into thoughtful marketing strategies and creative campagins that connect.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#work">Explore our work <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about">Get to know us ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="MAE Media graphic">
+          <div class="orbit">
+            <div class="orbit-inner">
+              <div class="mae-stamp">MAE.</div>
+            </div>
+          </div>
+          <div class="float-tag tag-one">Ideas with intention ✳</div>
+          <div class="float-tag tag-two">Strategy meets creativity</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="kicker">A little about us</div>
+          <h2>Data driven ideas paired with psychological insights<br>are the type that move people.</h2>
+        </div>
+
+        <div class="about-copy">
+          <p>
+            MAE Media is a collaborative agency built around the connections between psychology, consumer behavior, and marketing. We focus on understanding what people value, what motivates their purchase decisions, and why certain messages resonate.
+          </p>
+
+          <p>
+            By pairing audience research with analytics and creative execution, every campaign has a clear reason behind it.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+
+    <section id="services" style="background:#fff">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">How we think</div>
+            <h2>Understand people.<br>Build what resonates.</h2>
+          </div>
+
+          <p class="section-intro">
+            Our approach connects consumer psychology, data, and creative strategy to turn audience understanding into campaigns with purpose.
+          </p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <div class="service-icon">⌕</div>
+            <h3>Research & insights</h3>
+            <p>Consumer behavior, audience research, and data analysis to uncover what people value and what influences their choices.</p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">✳</div>
+            <h3>Campaign strategy</h3>
+            <p>Campaign objectives and positioning shaped by behavioral insights, audience needs, and client goals. </p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">◈</div>
+            <h3>Creative & content</h3>
+            <p>Brand storytelling and social creative that translate audience insights into relevant, memorable messages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Work -->
+
+    <section class="work-section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Selected work</div>
+            <h2>See how we think.</h2>
+          </div>
+
+          <p class="section-intro">
+            Explore our thought process on a case study of a local South Bend business.
+          </p>
+        </div>
+
+        <!-- Featured Blossom case study: visible as visitors scroll, with creative shown on the page -->
+        <article class="case-study" aria-labelledby="blossom-case-title">
+          <div class="case-study-top">
+            <div>
+              <div class="case-study-label">Featured case study · Brand awareness</div>
+              <h3 id="blossom-case-title">Blossom Floral Design</h3>
+              <p>A campaign concept for a florist located inside South Bend Memorial Hospital, focused on helping hospital visitors see flowers as a meaningful way to show care and support.</p>
+            </div>
+            <div class="case-study-message">
+              “Bring comfort when it matters most.”
+            </div>
+          </div>
+
+          <div class="case-study-details">
+            <div class="case-study-detail">
+              <span>01 · The challenge</span>
+              <h4>Make the value clear</h4>
+              <p>Potential customers may see flowers as more expensive than alternatives or feel unsure about choosing an arrangement, price, or florist while visiting a loved one in the hospital.</p>
+            </div>
+            <div class="case-study-detail">
+              <span>02 · The insight</span>
+              <h4>People want to show they care</h4>
+              <p>For friends and family visiting hospitalized patients, flowers can be more than a gift. They offer a tangible way to express support, care, and emotional encouragement.</p>
+            </div>
+            <div class="case-study-detail">
+              <span>03 · The idea</span>
+              <h4>Bring comfort, right to the room</h4>
+              <p>Position Blossom’s hospital location, customized arrangements, and free patient-room delivery as a convenient and thoughtful way to brighten someone’s stay.</p>
+            </div>
+          </div>
+
+          <div class="case-study-creative">
+            <div class="case-study-creative-head">
+              <h4>The Creatives</h4>
+              <p>Instagram and Facebook campaign advertisements</p>
+            </div>
+            <div class="case-study-ads">
+              <figure>
+                <img src="blossom-ad-1.png" alt="Blossom Floral Design social advertisement featuring a pink and white bouquet and free patient-room delivery">
+                <figcaption>Ad concept 1 · Lead with comfort and free delivery</figcaption>
+              </figure>
+              <figure>
+                <img src="blossom-ad-2.png" alt="Blossom Floral Design social advertisement featuring a blue and white bouquet, get well card, and online ordering information">
+                <figcaption>Ad concept 2 · Show a thoughtful gift in the hospital location and how to order</figcaption>
+              </figure>
+            </div>
+            <div class="case-study-measure">
+              <strong>How we planned to evaluate it:</strong> Track reach, impressions, engagement, and frequency across the two campaign waves. The campaign plan allocated an $80 social media budget, with a smaller first wave to build awareness and a larger second wave to extend reach.
+            </div>
+          </div>
+        </article>
+
+        <div class="other-work-heading">
+  <h2>Other Work</h2>
+  <p>Explore more of our strategy and marketing work.</p>
+</div>
+
+<div class="work-grid">
+
+
+          <!-- SIBC Project - Clickable -->
+
+          <article class="project">
+            <button class="project-button" type="button" id="sibcProject" aria-haspopup="dialog" aria-controls="sibcModal">
               <div class="project-art safety">
                 <div class="project-logo">SIBC<br>CONSULTING</div>
               </div>
@@ -1106,12 +1435,32 @@
 
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    // SIBC and class-project galleries
+    // Blossom campaign gallery
 
-    // The Blossom case study is displayed directly on the page, so there is
-    // no Blossom project button to initialize here. Keeping this script
-    // focused on the two clickable project cards prevents a missing element
-    // from stopping the rest of the gallery interactions.
+    const blossomModal = document.getElementById("blossomModal");
+    const blossomTrigger = document.getElementById("blossomProject");
+    const closeBlossom = document.getElementById("closeBlossomModal");
+
+    function openBlossomModal() {
+      blossomModal.classList.add("open");
+      document.body.classList.add("modal-open");
+      closeBlossom.focus();
+    }
+
+    function closeBlossomModal() {
+      blossomModal.classList.remove("open");
+      document.body.classList.remove("modal-open");
+      blossomTrigger.focus();
+    }
+
+    blossomTrigger.addEventListener("click", openBlossomModal);
+    closeBlossom.addEventListener("click", closeBlossomModal);
+
+    blossomModal.addEventListener("click", event => {
+      if (event.target === blossomModal) {
+        closeBlossomModal();
+      }
+    });
 
     // SIBC consulting gallery
 
@@ -1171,6 +1520,10 @@
 
     document.addEventListener("keydown", event => {
       if (event.key === "Escape") {
+        if (blossomModal.classList.contains("open")) {
+          closeBlossomModal();
+        }
+
         if (sibcModal.classList.contains("open")) {
           closeSibcModal();
         }
