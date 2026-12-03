@@ -582,7 +582,268 @@
 
     .case-study-measure strong { color: var(--navy); }
 
+/* Campaign results and recommendations */
+.campaign-results {
+  padding: 30px 32px 34px;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
 
+.campaign-results h4 {
+  color: var(--navy);
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+.campaign-results-intro {
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0 0 22px;
+  max-width: 800px;
+  font-size: .94rem;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 20px 0 24px;
+}
+
+.result-card {
+  background: #f7f8fc;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 19px;
+}
+
+.result-card span {
+  display: block;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-size: .67rem;
+  font-weight: 850;
+  margin-bottom: 9px;
+}
+
+.result-card strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.55rem;
+  letter-spacing: -.04em;
+  margin-bottom: 7px;
+}
+
+.result-card p {
+  color: var(--muted);
+  font-size: .83rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.campaign-chart-wrap {
+  display: grid;
+  grid-template-columns: minmax(190px, .8fr) 1.2fr;
+  gap: 28px;
+  align-items: center;
+  background: #f7f8fc;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px;
+  margin: 22px 0 26px;
+}
+
+.spend-pie {
+  width: min(220px, 100%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: auto;
+  background: conic-gradient(
+    #526ee8 0 43.77%,
+    #9aaddf 43.77% 63.34%,
+    #d6a2b7 63.34% 100%
+  );
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.spend-pie::after {
+  content: "";
+  position: absolute;
+  width: 57%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #f7f8fc;
+}
+
+.spend-pie-center {
+  z-index: 1;
+  text-align: center;
+  color: var(--navy);
+}
+
+.spend-pie-center strong {
+  display: block;
+  font-size: 1.65rem;
+  letter-spacing: -.05em;
+}
+
+.spend-pie-center span {
+  font-size: .72rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-weight: 800;
+}
+
+.chart-legend {
+  display: grid;
+  gap: 10px;
+}
+
+.chart-choice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: white;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color .2s, background .2s;
+}
+
+.chart-choice:hover,
+.chart-choice[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: #edf0ff;
+}
+
+.chart-choice-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 750;
+  font-size: .88rem;
+}
+
+.chart-dot {
+  width: 11px;
+  height: 11px;
+  display: inline-block;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.chart-choice strong {
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.chart-detail {
+  min-height: 54px;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: .88rem;
+  margin: 12px 2px 0;
+}
+
+.campaign-evaluation {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: .92rem;
+}
+
+.campaign-evaluation strong {
+  color: var(--navy);
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recommendation-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 21px;
+  background: #fff;
+}
+
+.recommendation-card .wave-label {
+  color: var(--blue);
+  font-size: .69rem;
+  font-weight: 850;
+  text-transform: uppercase;
+  letter-spacing: .13em;
+}
+
+.recommendation-card h5 {
+  color: var(--navy);
+  font-size: 1.05rem;
+  margin: 8px 0;
+}
+
+.recommendation-card p {
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.campaign-targets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.campaign-target {
+  background: #edf0f8;
+  border-radius: 13px;
+  padding: 16px;
+  text-align: center;
+}
+
+.campaign-target strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.25rem;
+}
+
+.campaign-target span {
+  display: block;
+  color: var(--muted);
+  font-size: .75rem;
+  margin-top: 5px;
+}
+
+@media (max-width: 700px) {
+  .results-grid,
+  .campaign-targets {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-chart-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-results {
+    padding: 24px 18px;
+  }
+}
     .project-button {
       display: block;
       width: 100%;
@@ -1125,6 +1386,171 @@
               <strong>How we planned to evaluate it:</strong> Track reach, impressions, engagement, and frequency across the two campaign waves. The campaign plan allocated an $80 social media budget, with a smaller first wave to build awareness and a larger second wave to extend reach.
             </div>
           </div>
+          <!-- Campaign evaluation and next steps -->
+<div class="campaign-results" id="blossom-results">
+  <div class="case-study-label">Campaign performance · Waves 1 & 2</div>
+  <h4>What the campaign results tell us</h4>
+
+  <p class="campaign-results-intro">
+    The first wave focused on awareness, while the second wave tested traffic-driving creative.
+    Together, the results show that the campaign generated affordable visibility and meaningful
+    website visits, with clear differences between the two ad versions.
+  </p>
+
+  <div class="results-grid">
+    <article class="result-card">
+      <span>Wave 1 · Awareness</span>
+      <strong>5,152</strong>
+      <p>People reached, with 6,174 impressions and an average frequency of 1.2.</p>
+    </article>
+
+    <article class="result-card">
+      <span>Wave 2 · Website traffic</span>
+      <strong>67 views</strong>
+      <p>Combined landing page views from Versions A and B, at an average cost of about $0.38 per view.</p>
+    </article>
+
+    <article class="result-card">
+      <span>Wave 2 · Strongest CTR</span>
+      <strong>4.97%</strong>
+      <p>Version A (zoomed-in creative) earned the higher click-through rate, compared with 2.33% for Version B.</p>
+    </article>
+  </div>
+
+  <h4>How the $45.51 in ad spend was distributed</h4>
+
+  <p class="campaign-results-intro">
+    Select a section of the chart legend to explore each campaign's spend and results.
+  </p>
+
+  <div class="campaign-chart-wrap">
+    <div class="spend-pie" role="img"
+      aria-label="Pie chart showing ad spend: Wave 1, $19.93; Wave 2 Version A, $8.91; Wave 2 Version B, $16.67.">
+
+      <div class="spend-pie-center">
+        <strong>$45.51</strong>
+        <span>Total spent</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="chart-legend" aria-label="Interactive campaign spending chart">
+
+        <button class="chart-choice" type="button" data-campaign="wave1" aria-pressed="true">
+          <span class="chart-choice-label">
+            <i class="chart-dot" style="background:#526ee8"></i>
+            Wave 1 · Awareness
+          </span>
+          <strong>$19.93 · 43.8%</strong>
+        </button>
+
+        <button class="chart-choice" type="button" data-campaign="wave2a" aria-pressed="false">
+          <span class="chart-choice-label">
+            <i class="chart-dot" style="background:#9aaddf"></i>
+            Wave 2 · Version A
+          </span>
+          <strong>$8.91 · 19.6%</strong>
+        </button>
+
+        <button class="chart-choice" type="button" data-campaign="wave2b" aria-pressed="false">
+          <span class="chart-choice-label">
+            <i class="chart-dot" style="background:#d6a2b7"></i>
+            Wave 2 · Version B
+          </span>
+          <strong>$16.67 · 36.6%</strong>
+        </button>
+
+      </div>
+
+      <p class="chart-detail" id="campaignChartDetail" aria-live="polite">
+        Wave 1 spent $19.93 and delivered 5,152 people reached, 6,174 impressions, a $3.23 CPM, and an average frequency of 1.2.
+      </p>
+    </div>
+  </div>
+
+  <div class="campaign-evaluation">
+    <p>
+      <strong>Wave 1 – Awareness:</strong>
+      The awareness campaign reached 5,152 people and generated 6,174 impressions.
+      Its $3.23 CPM and approximately $0.003 cost per impression indicate that it delivered visibility at a low cost.
+    </p>
+
+    <p>
+      <strong>Wave 2 – Version A (zoomed in):</strong>
+      Generated 24 landing page views at $0.37 each and achieved a 4.97% CTR.
+      This version was more effective at encouraging people to click.
+    </p>
+
+    <p>
+      <strong>Wave 2 – Version B (zoomed out):</strong>
+      Generated 43 landing page views at $0.39 each, with a 2.33% CTR.
+      It delivered 19 more views than Version A, but used $7.76 more in spend.
+      Compared with Version A, Version B produced 79% more views while spending 87% more,
+      so its higher volume did not translate into better cost efficiency.
+    </p>
+
+    <p>
+      <strong>Overall evaluation:</strong>
+      Wave 1 built affordable awareness, and Wave 2 moved some of that attention toward website visits.
+      Version A led in click-through rate and cost per view, while Version B produced more total views.
+      This gives us a useful direction for the next round of creative testing.
+    </p>
+  </div>
+
+  <div style="margin-top:30px">
+    <div class="case-study-label">What's next</div>
+    <h4>Future campaign recommendations</h4>
+
+    <div class="recommendation-grid">
+      <article class="recommendation-card">
+        <span class="wave-label">Wave 3</span>
+        <h5>Retarget previous viewers</h5>
+        <p>
+          Reach people who viewed or engaged with the earlier ads and encourage them to visit
+          the Blossom website. Use clear calls to action and make browsing bouquets and placing
+          an order as easy as possible.
+        </p>
+      </article>
+
+      <article class="recommendation-card">
+        <span class="wave-label">Wave 4</span>
+        <h5>Test real bouquet photography</h5>
+        <p>
+          Run another traffic campaign using real photos of Blossom bouquets taken inside
+          Memorial Hospital instead of AI-generated images. Compare the results with earlier
+          creatives and test different imagery, headlines, and calls to action.
+        </p>
+      </article>
+    </div>
+
+    <p class="campaign-evaluation" style="margin-top:20px">
+      <strong>Budget recommendation:</strong>
+      Increase the planned budget from approximately $80 to $160 to support greater reach,
+      repetition, and a more reliable sample for comparing creative performance.
+      Continue monitoring cost and engagement so future spending can be directed toward
+      the strongest-performing ads.
+    </p>
+
+    <h4 style="margin-top:24px">Targets for the next campaign</h4>
+
+    <div class="campaign-targets">
+      <div class="campaign-target">
+        <strong>$0.38 or lower</strong>
+        <span>Cost per landing page view</span>
+      </div>
+
+      <div class="campaign-target">
+        <strong>3% or higher</strong>
+        <span>Click-through rate (CTR)</span>
+      </div>
+
+      <div class="campaign-target">
+        <strong>180–420</strong>
+        <span>Landing page views</span>
+      </div>
+    </div>
+  </div>
+</div>
         </article>
 
         <div class="other-work-heading">
@@ -1490,7 +1916,27 @@
         closeClassProjectsModal();
       }
     });
+// Interactive campaign spending chart
+const campaignChartDetails = {
+  wave1: "Wave 1 spent $19.93 and delivered 5,152 people reached, 6,174 impressions, a $3.23 CPM, and an average frequency of 1.2.",
 
+  wave2a: "Wave 2 Version A spent $8.91 and generated 24 landing page views at $0.37 each, with a 4.97% click-through rate.",
+
+  wave2b: "Wave 2 Version B spent $16.67 and generated 43 landing page views at $0.39 each, with a 2.33% click-through rate."
+};
+
+document.querySelectorAll(".chart-choice").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".chart-choice").forEach(choice => {
+      choice.setAttribute("aria-pressed", "false");
+    });
+
+    button.setAttribute("aria-pressed", "true");
+
+    document.getElementById("campaignChartDetail").textContent =
+      campaignChartDetails[button.dataset.campaign];
+  });
+});
     // Escape key closes any open gallery
 
     document.addEventListener("keydown", event => {
