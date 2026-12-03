@@ -1435,32 +1435,7 @@
 
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Blossom campaign gallery
-
-    const blossomModal = document.getElementById("blossomModal");
-    const blossomTrigger = document.getElementById("blossomProject");
-    const closeBlossom = document.getElementById("closeBlossomModal");
-
-    function openBlossomModal() {
-      blossomModal.classList.add("open");
-      document.body.classList.add("modal-open");
-      closeBlossom.focus();
-    }
-
-    function closeBlossomModal() {
-      blossomModal.classList.remove("open");
-      document.body.classList.remove("modal-open");
-      blossomTrigger.focus();
-    }
-
-    blossomTrigger.addEventListener("click", openBlossomModal);
-    closeBlossom.addEventListener("click", closeBlossomModal);
-
-    blossomModal.addEventListener("click", event => {
-      if (event.target === blossomModal) {
-        closeBlossomModal();
-      }
-    });
+  
 
     // SIBC consulting gallery
 
